@@ -1,0 +1,22 @@
+{
+	"name": "slack-quiz-bot",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"test:unit": "vitest run test/index.spec.js",
+		"test:integration": "vitest run test/integration.spec.js",
+		"test:watch": "vitest --watch"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.5.30",
+		"vitest": "^2.1.8",
+		"wrangler": "^3.99.0"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	}
+}

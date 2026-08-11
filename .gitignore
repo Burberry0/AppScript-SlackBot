@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Wrangler / Cloudflare
+.wrangler/
+worker-bundle.js
+dist/
+
+# Secrets & local config
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
